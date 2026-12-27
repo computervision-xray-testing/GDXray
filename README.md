@@ -6,14 +6,20 @@ As a service to the X-ray testing and Computer Vision communities, we collected 
 
 > Mery, D.; Riffo, V.; Zscherpel, U.; Mondragón, G.; Lillo, I.; Zuccar, I.; Lobel, H.; Carrasco, M. (2015): GDXray: The database of X-ray images for nondestructive testing. Journal of Nondestructive Evaluation, 34.4:1-12. [[PDF](https://github.com/computervision-xray-testing/GDXray/blob/main/2015-GDXray-Paper.pdf)]
 
-GDXray includes five groups of images, which can be downloaded from the following links:
+GDXray includes five groups of X-ray images:
 
-- [Castings](https://www.dropbox.com/scl/fi/5e7m31ri5grvnl7kxt8mx/Castings.zip?rlkey=zetfg5g337d2ip265a16rcviw&st=gjub7hr3) (314 MB)
-- [Welds](https://www.dropbox.com/scl/fi/im896nbhllnbnol585fsq/Welds.zip?rlkey=u584im2jtrdxzmhrg2lcqtavv&st=sswtvnmd&dl=0) <sup>[1](#footnote-1)</sup> (209 MB) 
-- [Baggage](https://www.dropbox.com/scl/fi/fbnyz4h9892vh50qwelxl/Baggages.zip?rlkey=8pd4zrgimqq4tr0xcykjq17gw&st=epk8s4jw) (3.048 GB)
-- [Nature](https://www.dropbox.com/scl/fi/pq0dxrqd2mfya5kgtmprc/Nature.zip?rlkey=yazz50er58956qeqz2n6dzpxa&st=ozwma2c3) (192 MB)
-- [Settings](https://www.dropbox.com/scl/fi/h7as47nhbsqus485y44k8/Settings.zip?rlkey=bvuv205nydlt32gwz7k6oatv0&st=dsrxfi82) (73 MB)
+- Castings (314 MB)
+- Welds<sup>[1](#footnote-1)</sup> (209 MB) 
+- Baggage (3.048 GB)
+- Nature (192 MB)
+- Settings (73 MB)
 
 Each group has several series, and each series has several X-ray images. For instance, series C0001 contains 72 X-ray images of an aluminum casting (wheel). See the mentioned paper for a description.
 
 <a name="footnote-1">1</a>. The X-ray images of group Welds are included in GDXray thanks to the collaboration of Uwe Zscherpel at [Institute for Materials Research and Testing](https://www.bam.de/Navigation/EN/Home/home.html) (BAM), Berlin.
+
+## DOWNLOAD
+
+[Download Full GDXray]( https://drive.google.com/drive/folders/1p8HGgwWj9l_j-6yWybMPEccQPEjAjqqr?usp=sharing )
+
+
